@@ -1,0 +1,9 @@
+{
+  "bookOfZora": "0x666F717bD00911ac9a391b1e75122E251cbaa1dc",
+  "facets": {
+    "BookDataFacet": "0x9dCdeDB7A156B4717C63027F5FCa3204Ea5B71c9",
+    "ChapterFacet": "0x5fc9f3766dda59c16F788D0501214a139A4e6eBC",
+    "CompleteBookFacet": "0xE137F6d96302553eb7Ec05396B98f3e3f0B5c69B",
+    "NewBookFacet": "0x6614B7253f320E1D117b83177aD9B5d9BF03C9D6"
+  }
+}
